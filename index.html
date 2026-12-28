@@ -367,7 +367,8 @@
       const v = data.section_4_verdict || { vis: 0, verdict: 'HOLD' };
       lastVerdict = v.verdict;
       document.getElementById('vis-score').textContent = `${v.vis} / 100`;
-      document.getElementById('sha-hash').textContent = data.integrity_hash_sha256 || data.sha256 || '—';
+      document.getElementById('sha-hash').textContent = data.integrity_sha256 || data.integrity_hash_sha256 || data.sha256 || '—';
+      
 
       const sealTitle = document.getElementById('seal-title');
       const sealSub = document.getElementById('seal-sub');
